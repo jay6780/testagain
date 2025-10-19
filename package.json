@@ -1,0 +1,15 @@
+{
+  "name": "Vercel_api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/scrape-local.js",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^48.4.0"
+  }
+}
